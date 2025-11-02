@@ -1,0 +1,5 @@
+﻿  UnitTest.cpp
+C:\Project\LB07.2\LB07.2\main.cpp(53,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest.cpp')
+  
+  UnitTest.vcxproj -> C:\Project\LB07.2\x64\Debug\UnitTest.dll
