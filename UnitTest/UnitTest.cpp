@@ -1,6 +1,6 @@
 #include "pch.h"
 #include "CppUnitTest.h"
-#include "../LB07.2/main.cpp"
+#include "../LB07.2.Rec/main.cpp"
 
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
@@ -26,13 +26,9 @@ namespace UnitTest
                     matrix[i][j] = temp[i][j];
                 }
             }
-
-            int expected_matrix[4][7] = { {4,3,3,2,2,1,1},
-                          { 7,3,5,3,7,2,1 },
-                          { 4,3,3,2,2,1,1 },
-                          { 4,3,3,2,2,1,1 } };
-
-            int biggest = getBiggestOfMin(matrix, 3, 4);
+            std::vector<int> mins;
+            getMinsOuter(matrix, 3, 4, mins);
+            int biggest = getBiggestOfMin(mins, mins[0], mins.size());
 
             for (int i = 0; i < 3; i++) {
                 delete[] matrix[i];

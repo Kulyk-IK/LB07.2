@@ -22,25 +22,22 @@ void printMatrix(int** matrix, const int ROWS, const int COLUMNS) {
 }
 
 int getBiggestOfMin(int** matrix, const int ROWS, const int COLUMNS) {
-	std::vector<int> mins_elements;
 
+	int biggest = -1;
+	
 	for (int i = 0; i < COLUMNS; i++) {
 		if (i % 2 != 0)
 			continue;
 
-		int min_element = matrix[0][i];
+		int min_element_in_column = matrix[0][i];
 
 		for (int j = 0; j < ROWS; j++) {
-			if (matrix[j][i] < min_element)
-				min_element = matrix[j][i];
+			if (matrix[j][i] < min_element_in_column)
+				min_element_in_column = matrix[j][i];
 		}
-		mins_elements.push_back(min_element);
-	}
 
-	int biggest = mins_elements[0];
-	for (int i = 0; i < mins_elements.size(); i++) {
-		if (mins_elements[i] > biggest)
-			biggest = mins_elements[i];
+		if (min_element_in_column > biggest)
+			biggest = min_element_in_column;
 	}
 	return biggest;
 }

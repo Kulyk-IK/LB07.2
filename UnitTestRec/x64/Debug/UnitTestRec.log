@@ -1,0 +1,6 @@
+﻿  UnitTestRec.cpp
+C:\Project\LB07.2\LB07.2.Rec\main.cpp(75,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTestRec.cpp')
+  
+     Creating library C:\Project\LB07.2\x64\Debug\UnitTestRec.lib and object C:\Project\LB07.2\x64\Debug\UnitTestRec.exp
+  UnitTestRec.vcxproj -> C:\Project\LB07.2\x64\Debug\UnitTestRec.dll
